@@ -1,1 +1,1 @@
-Noticias dia 23/09/2020
+https://www.ea.com/es-es/games/apex-legends/news
